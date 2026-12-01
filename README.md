@@ -80,11 +80,11 @@ O benchmark submete $N=10$ prompts representativos de estruturas de dados divers
 
 ### Tabela Comparativa de Desempenho
 
-| Cenário | Tipo de Restrição | Validade Estrita (RFC 8259) | Validade Pós-Processada* | Tempo Médio por Saída |
+| Cenário | Tipo de Restrição | Validade Estrita (`json.loads`) | Validade Pós-Processada | Tempo Médio por Saída |
 | :--- | :--- | :---: | :---: | :---: |
-| **1. Baseline Ingênuo** | Nenhuma | **0.0%** | **0.0%** | ~17.43 s |
-| **2. Baseline Refinado** | *Soft Constraint* (Prompt Eng.) | **0.0%** | **100.0%** | ~6.01 s |
-| **3. PDA Logits Processor** | *Hard Constraint* (Autômato) | **100.0%** | **100.0%** | ~35.68 s |
+| **Baseline Ingênuo** | Nenhuma | **0,0%** (0/10) | **0,0%** (0/10) | **18,05 s** |
+| **Baseline Refinado** | *Soft Constraint* (Prompt) | **0,0%** (0/10) | **100,0%** (10/10) | **6,22 s** |
+| **PDA Logits Processor** | *Hard Constraint* (Autômato) | **100,0%** (10/10) | **100,0%** (10/10) | **35,25 s** |
 
 *\*Validade Pós-Processada indica a taxa de sucesso caso um sanitizador regex externo remova as marcas de bloco Markdown (` ```json `).*
 
